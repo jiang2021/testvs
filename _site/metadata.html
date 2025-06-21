@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en" class="h-100">
+  <head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Metadata Guidelines | CollectionBuilder-Sheets</title>
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+<!--
+  _____     ____        __  _           ___       _ __   __       
+ / ___/__  / / /__ ____/ /_(_)__  ___  / _ )__ __(_) /__/ /__ ____
+/ /__/ _ \/ / / -_) __/ __/ / _ \/ _ \/ _  / // / / / _  / -_) __/
+\___/\___/_/_/\__/\__/\__/_/\___/_//_/____/\_,_/_/_/\_,_/\__/_/   
+   
+    built with CollectionBuilder-Sheets
+    https://github.com/CollectionBuilder/collectionbuilder-sheets
+-->
+<meta name="generator" content="collectionbuilder-sheets" />
+<meta http-equiv="Content-Language" content="en-us" >
+
+<!-- load style sheets -->
+
+<link rel="stylesheet" href="/assets/lib/bootstrap.min.css" type="text/css">
+
+
+
+<!-- load custom css last to allow overrides -->
+<link rel="stylesheet" href="/assets/css/cb.css" type="text/css">
+
+
+
+<!-- Last build date: 2025-06-21 -->
+
+<script>
+    // include functions variable, necessary for Sheets pageinit to work! 
+    var includeFunctions = [ ]; 
+</script>
+
+  </head>
+  <body class="d-flex flex-column h-100">
+    <div id="skip-to-content"><a href="#maincontent">Skip to main content</a></div>
+    <div class="container">
+    <div class="row align-items-center">
+        <div id="title" class="col-12">
+            <h1 class="mt-2"><a class="text-dark" href="/" >CollectionBuilder-Sheets</a></h1>	 
+            <p>a template for creating simple digital exhibits</p>
+        </div>
+        
+    </div>
+</div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#page-nav" aria-controls="page-nav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        
+        
+        <div class="collapse navbar-collapse" id="page-nav">
+            <ul class="navbar-nav me-auto">
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/browse.html">Browse</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/subjects.html">Subjects</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/locations.html">Locations</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/map.html">Map</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/timeline.html">Timeline</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/data.html">Data</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/about.html">About</a>
+                </li></ul>
+            
+            <script>
+    function site_search() {
+        var query = document.getElementById("site-search").value;
+        window.open("/search/index.html?q=" + encodeURIComponent(query), "_self" );
+    }
+</script>
+<form class="form-inline my-2 my-lg-0" role="search" id="search" onsubmit="site_search(); return false;">
+    <div class="input-group">
+        <input id="site-search" class="form-control " type="text" placeholder="Search" aria-label="Search box">
+        <button class="btn btn-light" type="submit">
+            <span id="search-icon"><svg viewBox="0 0 1024 974" height="16px" width="20px"><path d="M960 832L710.875 582.875C746.438 524.812 768 457.156 768 384 768 171.96900000000005 596 0 384 0 171.969 0 0 171.96900000000005 0 384c0 212 171.969 384 384 384 73.156 0 140.812-21.562 198.875-57L832 960c17.5 17.5 46.5 17.375 64 0l64-64C977.5 878.5 977.5 849.5 960 832zM384 640c-141.375 0-256-114.625-256-256s114.625-256 256-256 256 114.625 256 256S525.375 640 384 640z"/></svg></span>
+            <span class="visually-hidden">Search</span>
+        </button>
+    </div>
+</form>
+            
+        </div>
+    </div>
+</nav>
+
+    <main id="maincontent" role="main" class="flex-shrink-0">
+    <div class="container my-4">
+  <div class="page-narrow">
+  <h1 id="metadata-guidelines">Metadata Guidelines</h1>
+
+<p>CollectionBuilder-Sheets loads and parses a metadata CSV directly to create your digital collection pages.
+To create metadata compatible with this CollectionBuilder-Sheets instance the best way to get started is to make of copy of our template in Google Drive:</p>
+
+<p class="text-center"><a href="https://docs.google.com/spreadsheets/d/1Uv9ytll0hysMOH1j-VL1lZx6PWvc1zf3L35sK_4IuzI/copy?usp=sharing" class="btn btn-outline-success">CollectionBuilder Metadata Template</a></p>
+
+<p>Alternatively, you can <a href="/assets/metadata-template.csv">download the template CSV</a> and work on your local machine.
+We suggest editing your CSV using <a href="https://www.libreoffice.org/">LibreOffice</a> Calc, <a href="https://openrefine.org/">OpenRefine</a>, or Google Sheets (and do not suggest using Excel, since Excel’s CSV output is not correctly formatted).</p>
+
+<p>Describe your items in your copy of the template, following the <a href="#metadata-fields">guidelines below</a>.</p>
+
+<p>Once you have items added you can test your metadata using the Config modal:</p>
+
+<p><button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#cbSetUpModal">Change the Metadata!</button></p>
+
+<hr />
+
+<h2 id="metadata-spreadsheet-terminology">Metadata Spreadsheet Terminology</h2>
+
+<div class="row">
+    
+    
+    <div class="col-md text-center">
+        <figure class="figure mx-3">
+            
+            
+            <a href="/assets/img/metadata_spreadsheet_parts.svg">
+                <img class="figure-img img-fluid rounded lazyload" alt="spreadsheet interface with parts labeled, including header, row, column, cell, and active cell" title="click to see item" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3C/svg%3E" data-src="/assets/img/metadata_spreadsheet_parts.svg" />
+            </a>
+            <figcaption class="figure-caption"></figcaption>
+            
+        </figure>
+    </div>
+
+
+
+</div>
+
+<p>When creating metadata in a spreadsheet we tend to use this terminology for the parts of the table:</p>
+
+<ul>
+  <li><em>columns</em> =&gt; “fields” (the metadata template elements used to describe specific qualities of all objects, essentially the categories of descriptions)</li>
+  <li><em>rows</em> =&gt; “records” or “items” (each row represents one object’s description)</li>
+  <li><em>cells</em> =&gt; “values” (the individual chunks of metadata)</li>
+</ul>
+
+<hr />
+
+<h2 id="metadata-fields">Metadata Fields</h2>
+
+<p>Each of the columns of the metadata template spreadsheet are described below
+(i.e. <strong>this is how to fill in your spreadsheet!</strong>).
+Please note <em>required</em> means that not having a value will result in your metadata not functioning in the digital collection.
+All other fields are optional, but suggested!</p>
+
+<p>These guidelines are a summary of fields used in this demo collection. 
+For creating your own project (where you can customize the metadata however you want) and more details, see the full <a href="https://collectionbuilder.github.io/cb-docs/docs/metadata/">CollectionBuilder metadata docs</a>.</p>
+
+<h3 id="objectid">objectid</h3>
+
+<ul>
+  <li><em>required</em></li>
+  <li>Unique identifier for the record. Each record needs to have a unique objectid or it won’t show up in the collection. It allows us to refer to the item in the collection.</li>
+  <li>Value must be all <strong>lowercase</strong> with no spaces or special characters. Underscores (<code class="language-plaintext highlighter-rouge">_</code>) and dashes (<code class="language-plaintext highlighter-rouge">-</code>) are okay; <strong>slashes (<code class="language-plaintext highlighter-rouge">/</code>) should NOT be used in this field</strong>.</li>
+  <li>Examples:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">example-01</code></li>
+      <li><code class="language-plaintext highlighter-rouge">example-02</code></li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="filename">filename</h3>
+
+<ul>
+  <li>The full URL to the object’s file online <em>or</em> the full filename of the item’s file contained in the “objects” folder of this repository.</li>
+  <li><em>Please note:</em> if you are testing online using the demo collection, only links will work!</li>
+  <li>Leave blank if their is no object file, or if it is a YouTube video.</li>
+  <li>Examples:
+    <ul>
+      <li>link to image: <code class="language-plaintext highlighter-rouge">https://digital.lib.uidaho.edu/digital/iiif/bar-stock/1147/full/max/0/default.jpg</code></li>
+      <li>link to image: <code class="language-plaintext highlighter-rouge">https://www.lib.uidaho.edu/collectionbuilder/demo-objects/mg101_b6_photographs_01.jpg</code></li>
+      <li>link to PDF: <code class="language-plaintext highlighter-rouge">https://cdm17254.contentdm.oclc.org/utils/getfile/collection/idahowater/id/186/filename/iwdl-cda_ellis_1932.pdf</code></li>
+      <li>image in the repository “objects” folder: <code class="language-plaintext highlighter-rouge">demo_001.jpg</code></li>
+      <li>PDF in the repository “objects” folder: <code class="language-plaintext highlighter-rouge">demo_002.pdf</code></li>
+    </ul>
+  </li>
+  <li><strong>Important note on external items:</strong> URLs to external media should always be secure HTTPS links. Media at HTTP links are likely to be blocked by browser security defaults as <a href="https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content">mixed content</a>, thus will not appear on your pages!</li>
+</ul>
+
+<h3 id="youtubeid">youtubeid</h3>
+
+<ul>
+  <li>This is the unique string assigned to a video when it is uploaded to YouTube. An easy way to find this is to look at the url for your YouTube video. The ID will be the string attached to the end of the url. For example, in “https://www.youtube.com/watch?v=sHhk1eAgopU” the youtubeid is <code class="language-plaintext highlighter-rouge">sHhk1eAgopU</code>.</li>
+  <li>Fill in <code class="language-plaintext highlighter-rouge">youtubeid</code> <strong>only</strong> for YouTube items–leave it blank for all other items! If your collection does not contain YouTube videos, you can delete the column.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">sHhk1eAgopU</code></li>
+</ul>
+
+<h3 id="title">title</h3>
+
+<ul>
+  <li><em>required</em></li>
+  <li>The title field is used to indicate the name of an item. This should be a short, descriptive set of words that identify the item.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">Portrait of Two Men Burned in the Forest Fire</code></li>
+</ul>
+
+<h3 id="creator">creator</h3>
+
+<ul>
+  <li>The person(s) or organization primarily responsible for making the resource.</li>
+  <li>Separate multiple creators using a semicolon <code class="language-plaintext highlighter-rouge">;</code></li>
+  <li>Examples:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Smith, John</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Doe, Jane; Smith, John</code></li>
+      <li><code class="language-plaintext highlighter-rouge">University of Idaho</code></li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="date">date</h3>
+
+<ul>
+  <li>When the item was created.</li>
+  <li>Dates should be represented in the ISO format <code class="language-plaintext highlighter-rouge">yyyy-mm-dd</code>.</li>
+  <li>Examples:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">1876-01-03</code></li>
+      <li><code class="language-plaintext highlighter-rouge">1903-04</code></li>
+      <li><code class="language-plaintext highlighter-rouge">1923</code></li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="description">description</h3>
+
+<ul>
+  <li>A detailed account of the object, a short narrative sentence communicating what it is and its contents. Try to include information contained in the object, such as details of the image or names of people depicted.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">Postcard of the Memorial Gymnasium on the University of Idaho campus in Moscow, Idaho.</code></li>
+</ul>
+
+<h3 id="subject">subject</h3>
+
+<ul>
+  <li>topic(s) related to the item.</li>
+  <li>Separate multiple subjects using a semicolon <code class="language-plaintext highlighter-rouge">;</code></li>
+  <li>Using a controlled vocabulary helps create consistency in the application of subject terms, connecting the with other objects and collections. We use the <a href="http://www.getty.edu/research/tools/vocabularies/aat/">Getty Art and Architecture Thesaurus</a> for our subjects.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">Dogs; Cats; Zebras</code></li>
+</ul>
+
+<h3 id="location">location</h3>
+
+<ul>
+  <li>The geographic location(s) / place names to which the item is tied.</li>
+  <li>Separate multiple locations using a semicolon <code class="language-plaintext highlighter-rouge">;</code></li>
+  <li>Using a controlled vocabulary helps create consistency in the application of location terms, connecting the with other objects and collections. We usually give place names in “City, State, Country” format.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">Pullman, Washington; Moscow, Idaho</code></li>
+</ul>
+
+<h3 id="latitude">latitude</h3>
+
+<ul>
+  <li>A geographic coordinate specifying the north-south position of an item.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">46.731643</code></li>
+  <li>latitude and longitude can be found using online mapping programs:
+    <ul>
+      <li>On <a href="https://itouchmap.com/?r=latlong">iTouch Maps</a> search or move the map to approximate location, then hold Shift and click on the spot. The lat/long will display below.</li>
+      <li>On <a href="https://www.google.com/maps/">Google Maps</a> click on the map, a box with the lat/long will display at the bottom. Double clicking on a spot will center the map on that location, and the lat/long is added to the URL where you can copy it from the address bar.</li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="longitude">longitude</h3>
+
+<ul>
+  <li>A geographic coordinate specifying the east-west position of an item.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">-117.165625</code></li>
+</ul>
+
+<h3 id="source">source</h3>
+
+<ul>
+  <li>The related source collection or resource from which the object is derived, like a citation back to the archival location. Generally follows the pattern “collection name, organization name, location, web link”.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">PG 8, Barnard-Stockbridge Collection, University of Idaho Library Special Collections and Archives</code></li>
+  <li>Example finding aid link: <code class="language-plaintext highlighter-rouge">http://archiveswest.orbiscascade.org/ark:/80444/xv65328</code></li>
+  <li>Example item page link: <code class="language-plaintext highlighter-rouge">https://www.lib.uidaho.edu/digital/barstock/items/barstock133.html</code></li>
+</ul>
+
+<h3 id="identifier">identifier</h3>
+
+<ul>
+  <li>The original unique identifier assigned to the object by the object’s source collection.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">pg8-x-545i</code></li>
+</ul>
+
+<h3 id="type">type</h3>
+
+<ul>
+  <li>The genre of the object, chosen from the <a href="https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/2003-02-12/">DCMI Type Vocabulary</a>.</li>
+  <li>Choose from:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Image;StillImage</code> (photographs, etc)</li>
+      <li><code class="language-plaintext highlighter-rouge">Image;MovingImage</code> (films)</li>
+      <li><code class="language-plaintext highlighter-rouge">Text</code> (documents)</li>
+      <li><code class="language-plaintext highlighter-rouge">Sound</code> (audio)</li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="format">format</h3>
+
+<ul>
+  <li><em>required</em></li>
+  <li>This field indicates the item’s digital media type using the <a href="https://www.iana.org/assignments/media-types/media-types.xhtml">MIME type</a> standards.</li>
+  <li>It is important to get this correct, or the item won’t be displayed correctly.</li>
+  <li>Choose from:
+    <ul>
+      <li>Image: <code class="language-plaintext highlighter-rouge">image/jpeg</code></li>
+      <li>Document: <code class="language-plaintext highlighter-rouge">application/pdf</code></li>
+      <li>Audio: <code class="language-plaintext highlighter-rouge">audio/mp3</code></li>
+      <li>Video / YouTube: <code class="language-plaintext highlighter-rouge">video/mp4</code></li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="rights">rights</h3>
+
+<ul>
+  <li>The rights field should include a free-text rights statement describing information about rights held in and over the object.</li>
+  <li>Example value: <code class="language-plaintext highlighter-rouge">Educational use includes non-commercial use of text and images in materials for teaching and research purposes. Digital reproduction rights granted by the University of Idaho Library. For other uses beyond free use, please contact University of Idaho Library Special Collections and Archives Department.</code></li>
+</ul>
+
+<h3 id="rightsstatement">rightsstatement</h3>
+
+<ul>
+  <li>This field is a standardized rights statement, designated in the form of a URI. It should be presented as a <a href="https://creativecommons.org/">creativecommons.org</a> URI or a <a href="https://rightsstatements.org/en/">rightsstatements.org</a> URI.</li>
+  <li>This helps users understand how they can use the digital objects, and libraries / project creators do their due diligence to represent intellectual property.</li>
+</ul>
+
+  </div>
+</div>
+    </main>
+    <footer class="bg-dark pt-4 mt-auto container-fluid">
+
+    <div class="row border-bottom border-white pb-4 mb-2">
+
+        <div class="col-md-7 px-4 mt-3">
+
+            <h2 class="h4"><a href="/" class="text-white">CollectionBuilder-Sheets</a></h2>
+            <p class="text-white"><small>CollectionBuilder-Sheets is a template for creating simple digital exhibit websites by loading collection metadata directly from a CSV, designed for teaching digital library skills.</small></p>
+            <nav>
+                <ul id="footer-nav" class="nav nav-pills ">
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/browse.html">Browse</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/subjects.html">Subjects</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/locations.html">Locations</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/map.html">Map</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/timeline.html">Timeline</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/data.html">Data</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/about.html">About</a>
+                    </li></ul>
+            </nav>
+
+        </div>
+
+        <div class="col-md-5 mt-3 text-center">
+
+           
+            <p class="text-white text-md-end" id="footer-credits">
+                <small><em>built with</em>
+                    <a href="https://collectionbuilder.github.io/" title="CollectionBuilder">
+                        <img src="/assets/img/collectionbuilder-logo.png" class="img-fluid" alt="CollectionBuilder" >
+                    </a>
+                </small>
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-12 text-center pt-3 pb-1">
+        <p class="text-white">Last updated 2025</p>
+    </div>
+
+</footer>
+    <!-- Bootstrap bundle JS -->
+<script src="/assets/lib/bootstrap.bundle.min.js"></script>
+<!-- load other js -->
+<script src="/assets/lib/lazysizes.min.js" async></script>
+
+<!-- dev buttons -->
+<div id="cbSetUpDevBtns" class="position-absolute top-0 end-0 p-3 bg-dark bg-opacity-75">
+    <button class="btn btn-sm btn-link text-white" onclick="refreshMetadata()" id="refreshButton">
+        <svg class="bi icon-sprite" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd" d="M8 3a5 5 0 1 0 4.546 2.914.5.5 0 0 1 .908-.417A6 6 0 1 1 8 2v1z"/>
+            <path d="M8 4.466V.534a.25.25 0 0 1 .41-.192l2.36 1.966c.12.1.12.284 0 .384L8.41 4.658A.25.25 0 0 1 8 4.466z"/>
+        </svg>
+        Refresh Metadata
+    </button>
+    <button class="btn btn-sm btn-link text-white" data-bs-toggle="modal" data-bs-target="#cbSetUpModal">
+        <svg class="bi icon-sprite" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z"/>
+            <path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z"/>
+        </svg> 
+        Change Metadata
+    </button>
+</div>
+<!-- Set up modal -->
+<div class="modal fade" id="cbSetUpModal" tabindex="-1" aria-labelledby="cbSetUpModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title" id="cbSetUpModalLabel">CollectionBuilder-Sheets Config</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+
+                <p>Welcome to CollectionBuilder-Sheets!</p>
+                
+                <p>Using the options below you can select demo metadata to explore a pre-built collection, or load your own metadata from the web or your local computer. The configurations are temporarily stored in your browser's session storage, so will remain only until you close this window!</p>
+
+                <div class="accordion my-5" id="cbMetadataOptions">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Select Demo Metadata
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#cbMetadataOptions">
+                            <div class="accordion-body">
+                                <p>Select one of our example collections</p>
+                                <p>
+                                    <form id="demoMetadata" onsubmit="cbMetadataSelector(this.cbDemoMetadataSelect.value); return false;">
+                                        <div class="input-group">
+                                            <select name="cbDemoMetadataSelect" class="form-select" aria-label="Select demo metadata option">
+                                                <option selected value="https://collectionbuilder.github.io/collectionbuilder-sheets/assets/demo-metadata.csv">Default Demo Metadata</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/psychiana_cbdemo_gh.csv">Psychiana Demo</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/watkins_cbdemo_gh.csv">Watkins Mine Interiors Demo</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/idaho_cities_cbdemo_urls.csv">Idaho Cities Demo</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/nwpostcards_cbdemo_urls.csv">Northwest Historical Postcards Demo</option>
+                                            </select>
+                                            
+                                            <button class="btn btn-dark" type="submit">
+                                                Submit
+                                            </button>
+                                            
+                                        </div>
+                                    </form>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-3 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Use Metadata CSV Link (e.g. Google Sheet)
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#cbMetadataOptions">
+                            <div class="accordion-body">
+                                <p>Paste in the full url for a CSV hosted online, such as a published Google Sheet (see below for <a href="#how-to-publish-your-google-sheet">instructions</a>!)</p>
+                                <p>
+                                    <form id="metadataUrl" onsubmit="cbMetadataSelector(this.csvUrl.value); return false;">
+                                        <div class="input-group">
+                                            <input type="url" name="csvUrl" class="form-control" placeholder="Paste in the full URL to CSV hosted online">
+                                            <button class="btn btn-dark" type="submit">
+                                                Submit
+                                            </button>
+                                        </div>
+                                    </form>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-3 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Use Metadata CSV from your Computer
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#cbMetadataOptions">
+                            <div class="accordion-body">
+                                <p>Select a CSV file from your computer</p>
+                                <p>
+                                    <form id="metadataFile" onsubmit="cbMetadataSelector(this.csvFile.files[0]); return false;">
+                                        <div class="input-group">
+                                            <input type="file" accept=".csv" name="csvFile" class="form-control">
+                                            <button class="btn btn-dark" type="submit">
+                                                Submit
+                                            </button>
+                                        </div>
+                                    </form>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Metadata Tips</h2>
+
+                <p>Set up your metadata carefully following the <a href="/metadata.html">template guidelines</a>.
+                Be especially careful with column names in the first row–they need to exactly match the template, with no spaces and no extra white space at the end of the value. Records without an “objectid” will be skipped.</p>
+                    
+                <p>Note: no information is sent to the server, the metadata and configuration change is only on your computer.</p>
+                    
+                <h3 id="how-to-publish-your-google-sheet">How to Publish Your Google Sheet</h3>
+                    
+                <ul>
+                    <li>In your Google Sheet, ensure that your metadata is the first sheet in the spreadsheet (by default named "Sheet1"). The tabs can be dragged to reorder if necessary.</li>
+                    <li>Click “File”, “Share”, and select “Publish to the Web”.</li>
+                    <li>On the popup modal, use the dropdowns in “Link” tab to select “Entire Document” and “Comma-separated values (.csv)” options, then click “Publish” button.</li>
+                    <li>Copy the link that is provided.</li>
+                    <li>In the "Use Metadata CSV Link" form above, paste the link and click "Submit".</li>
+                </ul>
+                    
+                <p>For example, a published link looks like:</p>
+                
+                <p><code class="language-plaintext highlighter-rouge">https://docs.google.com/spreadsheets/d/e/2PACX-1vSn7AA-cbsXT3_nNUGftc1ab-CKXOJHMQCIENeR9NHElbyI9_qA99o0-HNZdG04v-M2_N21bUe_krQQ/pub?output=csv</code></p>
+                    
+                <h3 id="how-to-download-your-google-sheet-as-csv">How to Download Your Google Sheet as CSV</h3>
+                
+                <ul>
+                    <li>On your Google Sheet, switch to the sheet tab that contains your metadata (by default "Sheet1").</li>
+                    <li>Click “File”, “Download”, and select as "Comma Separated Values (.csv)”</li>
+                    <li>The file should download to your computer’s Downloads folder</li>
+                    <li>In the "Use Metadata CSV from your Computer" form above, click “Choose file” and navigate in your file explorer to select the downloaded CSV, then click "Submit".</li>
+                </ul>
+                
+                <h3 id="other-web-csv">Other Web CSV</h3>
+                
+                <p>If you have a CSV available anywhere on the web, you can use it by referencing the full URL. 
+                However, depending on where your CSV is hosted, you may encounter <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS/Errors">CORS errors</a>.</p>
+                
+                <p>For example, to use a CSV hosted in a GitHub repository, use the “raw” link:</p>
+                
+                <p><code class="language-plaintext highlighter-rouge">https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/psychiana_cbdemo_gh.csv</code></p>
+                
+                <p>Paste the link into the "Use Metadata CSV Link" form above and click Submit.</p>
+
+                <h2 id="share-via-url">Share via URL</h2>
+
+                <p>To share your work with others, the default template can also load web CSV metadata specified as a parameter in the URL.
+                Add your full metadata link to the end of the CB-Sheets instance’s URL as the “csv” option, like:</p>
+
+                <p><code class="language-plaintext highlighter-rouge">https://collectionbuilder.github.io/collectionbuilder-sheets/?csv=&lt;your metadata url here&gt;</code></p>
+
+                <p>For example:</p>
+
+                <p><code class="language-plaintext highlighter-rouge">https://collectionbuilder.github.io/collectionbuilder-sheets/?csv=https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/psychiana_cbdemo_gh.csv</code></p>
+
+                <p>or</p>
+
+                <p><code class="language-plaintext highlighter-rouge">https://collectionbuilder.github.io/collectionbuilder-sheets/?csv=https://docs.google.com/spreadsheets/d/e/2PACX-1vSn7AA-cbsXT3_nNUGftc1ab-CKXOJHMQCIENeR9NHElbyI9_qA99o0-HNZdG04v-M2_N21bUe_krQQ/pub?output=csv</code></p>
+
+                <p><strong>Note:</strong> the metadata URL can not have any <code class="language-plaintext highlighter-rouge">&amp;</code> (i.e. additional query string parameters). 
+                Having a <code class="language-plaintext highlighter-rouge">&amp;</code> in the URL will cause the parsing to fail.</p>
+ 
+            </div>
+        </div>
+    </div>
+</div>
+  
+<script src="/assets/lib/papaparse.min.js"></script>
+<script>
+
+/* set up the pageInit function that will run all item features and feature includes */ 
+function pageInit(items) {
+    // check for include functions on page
+    if(includeFunctions) { 
+        // iterate over functions and init
+        for (var i = 0; i < includeFunctions.length; ++i) {
+            try { 
+                includeFunctions[i](items);
+            } catch (error) {
+                console.log("Issue with include function: " + includeFunctions[i].name); 
+                console.error(error);
+            }
+        }
+    }
+}
+
+/* function to retrieve metadata, parse, add to sessionStorage, and init page */ 
+function cbGetMetadata(metadata_url) {
+    /* add loading icon while getting csv */ 
+    var loadingIcon = document.createElement("div");
+    loadingIcon.classList.add("text-center", "p-4");
+    loadingIcon.innerHTML = '<strong>Loading...</strong> <div class="spinner-border text-dark" role="status"></div>';
+    document.querySelector("main").prepend(loadingIcon);
+    /* use papaparse to get metadata from configured CSV URL, then init page */
+    Papa.parse(metadata_url, {
+        download: true,
+        header: true,
+        complete: (results) => { 
+            cb_items = results.data.filter(item => item["objectid"]);
+            sessionStorage.setItem("cb_items_store", JSON.stringify(cb_items));
+            pageInit(cb_items);
+            loadingIcon.classList.add('d-none');
+        },
+        error: (err) => {
+            console.log("There is an error parsing your CSV! Please check the configured URL or file. The most common issue is incorrect filename, path, or URL so that your CSV is not found.");
+        }
+    });
+}
+
+/* function used by set up modal to set metadata */ 
+function cbMetadataSelector(metadata_url) { 
+    // record in session store
+    sessionStorage.setItem("cb_metadata_set", metadata_url);
+    // remove old session store
+    sessionStorage.removeItem("cb_items_store");
+    // give url to papa parse
+    cbGetMetadata(metadata_url);
+    // redirect to home
+    window.location.href = "/";
+}
+
+/* function used by dev buttons to reload metadata */
+function refreshMetadata () {
+    // remove metadata
+    sessionStorage.removeItem("cb_items_store");
+    // reload
+    location.reload();
+}
+function resetMetadata () {
+    // remove data
+    sessionStorage.removeItem("cb_items_store");
+    sessionStorage.removeItem("cb_metadata_set");
+    // reload
+    location.reload();
+}
+
+
+/* set base variables */
+var cb_items = [];
+var config_metadata = "";
+
+/* set up the metadata */
+
+// check for csv option in url
+var queryString = new URLSearchParams(window.location.search);
+if (queryString.has('csv') && queryString.get('csv').trim().length > 0) {
+    // if url has csv query string, use that as metadata link
+    var metadataUrlParam = queryString.get('csv');
+    // record in session store
+    sessionStorage.setItem("cb_metadata_set", metadataUrlParam);
+    // give url to papa parse
+    cbGetMetadata(metadataUrlParam);
+} else  if (sessionStorage.getItem("cb_items_store")) {
+    // if items are already in sessionStorage init page
+    cb_items = JSON.parse(sessionStorage.getItem("cb_items_store"));
+    pageInit(cb_items);
+} else if (sessionStorage.getItem("cb_metadata_set") && sessionStorage.getItem("cb_metadata_set").includes("https://")) {
+    // if temporary metadata is set
+    cbGetMetadata(sessionStorage.getItem("cb_metadata_set"));
+} else if (config_metadata != "") { 
+    // if metadata is configured but not yet loaded
+    cbGetMetadata(config_metadata);
+} else {
+    // if no CSV is configured, show the setup modal
+    const setUpModal = new bootstrap.Modal(document.getElementById('cbSetUpModal')); 
+    setUpModal.show();
+}
+
+</script>
+    
+
+    <script>
+    // When the user scrolls down from the top of the document, show the button
+    window.onscroll = function () {
+        if (document.body.scrollTop > 500 || document.documentElement.scrollTop > 500) {
+            document.getElementById("scroll-to-top").style.display = "block";
+        } else {
+            document.getElementById("scroll-to-top").style.display = "none";
+        }
+    }
+</script>
+<a href="#maincontent" id="scroll-to-top" class="btn btn-link" title="Back to Top">
+    <span class="visually-hidden">Back to top</span>
+    <svg class="bi icon-sprite" role="img" aria-label="Up Arrow">
+        <use xlink:href="/assets/lib/cb-icons.svg#icon-back-to-top"/>
+    </svg>
+</a>
+  </body>
+</html>

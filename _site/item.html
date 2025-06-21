@@ -1,0 +1,1048 @@
+<!doctype html>
+<html lang="en" class="h-100">
+  <head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Collection Item | CollectionBuilder-Sheets</title>
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+<!--
+  _____     ____        __  _           ___       _ __   __       
+ / ___/__  / / /__ ____/ /_(_)__  ___  / _ )__ __(_) /__/ /__ ____
+/ /__/ _ \/ / / -_) __/ __/ / _ \/ _ \/ _  / // / / / _  / -_) __/
+\___/\___/_/_/\__/\__/\__/_/\___/_//_/____/\_,_/_/_/\_,_/\__/_/   
+   
+    built with CollectionBuilder-Sheets
+    https://github.com/CollectionBuilder/collectionbuilder-sheets
+-->
+<meta name="generator" content="collectionbuilder-sheets" />
+<meta http-equiv="Content-Language" content="en-us" >
+
+<!-- load style sheets -->
+
+<link rel="stylesheet" href="/assets/lib/bootstrap.min.css" type="text/css">
+
+
+
+<!-- load custom css last to allow overrides -->
+<link rel="stylesheet" href="/assets/css/cb.css" type="text/css">
+
+
+
+<!-- Last build date: 2025-06-21 -->
+
+<script>
+    // include functions variable, necessary for Sheets pageinit to work! 
+    var includeFunctions = [ ]; 
+</script>
+
+  </head>
+  <body class="d-flex flex-column h-100">
+    <div id="skip-to-content"><a href="#maincontent">Skip to main content</a></div>
+    <div class="container">
+    <div class="row align-items-center">
+        <div id="title" class="col-12">
+            <h1 class="mt-2"><a class="text-dark" href="/" >CollectionBuilder-Sheets</a></h1>	 
+            <p>a template for creating simple digital exhibits</p>
+        </div>
+        
+    </div>
+</div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#page-nav" aria-controls="page-nav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        
+        
+        <div class="collapse navbar-collapse" id="page-nav">
+            <ul class="navbar-nav me-auto">
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/browse.html">Browse</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/subjects.html">Subjects</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/locations.html">Locations</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/map.html">Map</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/timeline.html">Timeline</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/data.html">Data</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="/about.html">About</a>
+                </li></ul>
+            
+            <script>
+    function site_search() {
+        var query = document.getElementById("site-search").value;
+        window.open("/search/index.html?q=" + encodeURIComponent(query), "_self" );
+    }
+</script>
+<form class="form-inline my-2 my-lg-0" role="search" id="search" onsubmit="site_search(); return false;">
+    <div class="input-group">
+        <input id="site-search" class="form-control " type="text" placeholder="Search" aria-label="Search box">
+        <button class="btn btn-light" type="submit">
+            <span id="search-icon"><svg viewBox="0 0 1024 974" height="16px" width="20px"><path d="M960 832L710.875 582.875C746.438 524.812 768 457.156 768 384 768 171.96900000000005 596 0 384 0 171.969 0 0 171.96900000000005 0 384c0 212 171.969 384 384 384 73.156 0 140.812-21.562 198.875-57L832 960c17.5 17.5 46.5 17.375 64 0l64-64C977.5 878.5 977.5 849.5 960 832zM384 640c-141.375 0-256-114.625-256-256s114.625-256 256-256 256 114.625 256 256S525.375 640 384 640z"/></svg></span>
+            <span class="visually-hidden">Search</span>
+        </button>
+    </div>
+</form>
+            
+        </div>
+    </div>
+</nav>
+
+    <main id="maincontent" role="main" class="flex-shrink-0">
+    <div class="container py-3">
+    <ul class="breadcrumb h6">
+        <li class="breadcrumb-item"><a class="text-dark" href="/">CollectionBuilder-Sheets</a></li>
+        <li class="breadcrumb-item"><a class="text-dark" href="/browse.html">Browse</a></li>
+        <li id="bc-title" class="breadcrumb-item active text-dark" aria-current="page"></li>
+    </ul>
+    <div class="my-0 h5 small" id="item-format"></div>
+    <h2 id="item-title" class="mb-3"></h2>
+
+    <div id="loading" class="text-center">
+        <div class="spinner-border text-secondary" role="status"><span class="visually-hidden">Loading...</span></div>
+    </div>
+
+    <div class="row justify-content-center">
+
+        <div class="col-12 col-md-10">
+            <div id="item-content"></div>
+        </div>
+        <div class="col-12 col-md-10">
+            <div id="item-metadata">
+            </div>
+        </div> 
+    </div>
+
+    <div id="browse-buttons" class="text-center">
+        <a class="btn btn-secondary" href="/browse.html">&laquo; Back to Collection Browse</a>
+    </div>
+    <div id="item-nav"></div>
+ 
+</div>
+
+    </main>
+    <footer class="bg-dark pt-4 mt-auto container-fluid">
+
+    <div class="row border-bottom border-white pb-4 mb-2">
+
+        <div class="col-md-7 px-4 mt-3">
+
+            <h2 class="h4"><a href="/" class="text-white">CollectionBuilder-Sheets</a></h2>
+            <p class="text-white"><small>CollectionBuilder-Sheets is a template for creating simple digital exhibit websites by loading collection metadata directly from a CSV, designed for teaching digital library skills.</small></p>
+            <nav>
+                <ul id="footer-nav" class="nav nav-pills ">
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/browse.html">Browse</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/subjects.html">Subjects</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/locations.html">Locations</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/map.html">Map</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/timeline.html">Timeline</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/data.html">Data</a>
+                    </li>
+                    <li class="nav-item">
+                    
+                        <a class="nav-link text-light" href="/about.html">About</a>
+                    </li></ul>
+            </nav>
+
+        </div>
+
+        <div class="col-md-5 mt-3 text-center">
+
+           
+            <p class="text-white text-md-end" id="footer-credits">
+                <small><em>built with</em>
+                    <a href="https://collectionbuilder.github.io/" title="CollectionBuilder">
+                        <img src="/assets/img/collectionbuilder-logo.png" class="img-fluid" alt="CollectionBuilder" >
+                    </a>
+                </small>
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-12 text-center pt-3 pb-1">
+        <p class="text-white">Last updated 2025</p>
+    </div>
+
+</footer>
+    <!-- Bootstrap bundle JS -->
+<script src="/assets/lib/bootstrap.bundle.min.js"></script>
+<!-- load other js -->
+<script src="/assets/lib/lazysizes.min.js" async></script>
+<script src="/assets/lib/spotlight.bundle.js" defer></script>
+<script>
+/* function to find links to objects from filename field */ 
+function findFileLink(record) {
+    var fileLink = record.filename.includes('/') ? record.filename : "/objects/" + record.filename;
+    return fileLink;
+}
+/* function to create item page features */ 
+function displayItem(record, prev_id, next_id, compound_object) { 
+
+    /* add item title */
+    var objectTitle = record.title;
+    document.getElementById("bc-title").innerHTML = objectTitle;
+
+    /* get item format for item title */
+    var itemFormat;
+    if (compound_object.length > 0) {
+        itemFormat = record.format.replace("_", " ").toUpperCase() + ' (' + compound_object.length + ' Items)';
+    } else if (record.format.includes("pdf")) {
+        itemFormat = "PDF";
+    } else if (record.format.includes("/")) {
+        itemFormat = record.format.split("/")[0].toUpperCase();
+    } else {
+        itemFormat = record.format.replace("_", " ").toUpperCase();
+    }
+    document.getElementById("item-format").innerHTML = itemFormat;
+    document.getElementById("item-title").innerHTML = record.format.includes('record') ? objectTitle : objectTitle + '<a href="#item-metadata" class="ms-5 btn btn-sm btn-outline-dark small">Item Info <svg class="bi icon-sprite" role="img" aria-label="Jump to Item Info"><use xlink:href="/assets/lib/cb-icons.svg#arrow-down"/></svg></a>';
+    
+    /* add object */ 
+    var format = "" + record.format;
+    var objectLink = findFileLink(record);
+    var itemImage, itemLink;
+
+    /* function to add item to page */
+    var itemDisplay, itemDownload;
+    function addItem(item) {
+        if (item.format.includes('image')) {
+            itemDisplay = '<a class="spotlight gallery-img" data-download="true" href="' + findFileLink(item) + '"><img class="img-fluid" src="' + findFileLink(item) + '" alt="' + item.title + '">';
+            itemDisplay += record.format.includes('multiple') ? '</a>' : '<div><small class="text-dark">Click to view full screen</small></div></a>';
+            itemDownload = '<a href="' + findFileLink(item) + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">Download ' + item.format.split("/").pop().toUpperCase() + '</a>';
+        } else if (item.format.includes('pdf')) {
+            itemDisplay = '<div class="ratio ratio-4x3"><object title="PDF file of ' + item.title + '" data="' + findFileLink(item) + '" type="application/pdf" width="100%"><p>The PDF is not rendering in your browser. Please use the button below to download the PDF.</p></object></div>';
+            itemDownload = '<a href="' + findFileLink(item) + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">Download PDF</a>';
+        } else if (item.format.includes('audio')) {
+            itemDisplay = '<audio controls class="w-100"><source src="' + findFileLink(item) + '">Your browser does not support the audio element. Please <a href="' + findFileLink(item) + '">download the audio file</a>.</audio>';
+            itemDownload = '<a href="' + findFileLink(item) + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">Download ' + item.format.split("/").pop().toUpperCase() + '</a>';
+        } else if (item.youtubeid) {
+            itemDisplay = '<div class="ratio ratio-16x9"><iframe title="video embed ' + item.title + '" src="https://www.youtube-nocookie.com/embed/' + item.youtubeid + '?enablejsapi=1&rel=0&modestbranding=1" allowfullscreen></iframe></div>';
+            itemDownload = '<a href="https://youtu.be/' + item.youtubeid + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">View on YouTube</a>';
+        } else if (item.vimeoid) {
+            itemDisplay = '<div class="ratio ratio-16x9"><iframe title="video embed ' + item.title + '"src="https://player.vimeo.com/video/' + item.vimeoid + '" allowfullscreen></iframe></div>';
+            itemDownload = '<a href="https://vimeo.com/' + item.vimeoid + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">View on Vimeo</a>';
+        } else if (item.format.includes('video')) {
+            itemDisplay = '<video controls class="w-100"><source src="' + findFileLink(item) + '">Your browser does not support the video tag. Please <a href="' + findFileLink(item) + '">download the video file</a>.</video>';
+            itemDownload = '<a href="' + findFileLink(item) + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">Download ' + item.format.split("/").pop().toUpperCase() + '</a>';
+        } else if (item.format.includes('record')) {
+            itemDisplay = item === record ? '' : '<img class="w-25" src="/assets/lib/icons/file-text.svg" alt="No preview found">';
+            itemDownload = findFileLink(item) != "" ? '<a href="' + findFileLink(item) + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">Link to Object</a>' : '';
+        } else {
+            /* fall back to no preview if it doesn't know the format */
+            itemDisplay = '<img class="w-50" src="/assets/lib/icons/file-earmark.svg" alt="No preview found">';
+            itemDownload = '<a href="' + findFileLink(item) + '" target="_blank" rel="noopener" class="btn btn-outline-primary" title="Object download">Download Object</a>';
+        }
+        if (item === record) { itemImage = itemDisplay; }
+    };
+
+    /* function to add item metadata */
+    function generateMetadata(item) {
+        var fields = '<dl>';
+        if (item["title"]) { fields += '<dt class="field">Title:</dt> <dd class="field-value">' + item["title"] + '</dd>'; }
+        if (item["creator"]) { fields += '<dt class="field">Creator:</dt> <dd class="field-value">' + item["creator"] + '</dd>'; }
+        if (item["date"]) { fields += '<dt class="field">Date Created:</dt> <dd class="field-value">' + item["date"] + '</dd>'; }
+        if (item["description"]) { fields += '<dt class="field">Description:</dt> <dd class="field-value">' + item["description"] + '</dd>'; }
+        
+        if (item["subject"]) {
+            var topics = item["subject"].split(';');
+            var browseLinks = "";
+            for (var i = 0, len = topics.length; i < len; i++) {
+                if (topics[i] != "") {
+                    browseLinks += '<a class="btn btn-link" href="/browse.html#' + encodeURIComponent(topics[i].trim()) + '">' + topics[i].trim() + '</a> ';
+                }
+            }
+            fields += '<dt class="field">Subjects:</dt> <dd class="field-value">' + browseLinks + '</dd>';
+        }if (item["location"]) { fields += '<dt class="field">Location:</dt> <dd class="field-value">' + item["location"] + '</dd>'; }
+        if (item["latitude"]) { fields += '<dt class="field">Latitude:</dt> <dd class="field-value">' + item["latitude"] + '</dd>'; }
+        if (item["longitude"]) { fields += '<dt class="field">Longitude:</dt> <dd class="field-value">' + item["longitude"] + '</dd>'; }
+        if (item["source"]) { fields += '<dt class="field">Source:</dt> <dd class="field-value">' + item["source"] + '</dd>'; }
+        if (item["identifier"]) { fields += '<dt class="field">Source Identifier:</dt> <dd class="field-value">' + item["identifier"] + '</dd>'; }
+        if (item["type"]) { fields += '<dt class="field">Type:</dt> <dd class="field-value">' + item["type"] + '</dd>'; }
+        if (item["format"]) { fields += '<dt class="field">Format:</dt> <dd class="field-value">' + item["format"] + '</dd>'; }
+        if (item["rights"]) { fields += '<dt class="field">Rights:</dt> <dd class="field-value">' + item["rights"] + '</dd>'; }
+        if (item["rightsstatement"]) { fields += '<dt class="field">Rights Statement:</dt> <dd class="field-value"><a href="' + item["rightsstatement"] + '" target="_blank" rel="noopener">' + item["rightsstatement"] + '</a></dd>'; }
+        
+        fields += '</dl>';
+        return fields;
+    };
+
+    /* function to add download, timeline, and map links */
+    function addButtons(item) {
+        itemLink = '<div class="btn-group" role="group" aria-label="Item options">'
+        
+        /* add link to view on timeline */
+        if (item.date) {
+            var itemYear;
+            if (item.date.includes('-')) {
+                itemYear = item.date.split('-')[0];
+            } else if (item.date.includes('/')) {
+                itemYear = item.date.split('/').pop();
+            } else {
+                itemYear = item.date;
+            }
+            var timelineButton = '<a href="/timeline.html#y' + itemYear + '" class="btn btn-outline-primary">View on Timeline</a>';
+            /* add timeline link to children only if specified in theme.yml */
+            
+                itemLink += timelineButton;
+            
+        }
+        /* add link to view on map */
+        var itemMarker = item.parentid ? item.parentid : itemPageId;
+        var mapButton = '<a href="/map.html?location=' + item.latitude + ',' + item.longitude + '&marker=' + itemMarker +'" class="btn btn-outline-primary">View on Map</a>';
+        if (item.latitude && item.longitude) {
+            /* add map link to children only if specified in theme.yml */
+            
+                itemLink += mapButton;
+            
+        }itemLink += item.format.includes('compound_object') || item.format.includes('multiple') ? compoundDownload : itemDownload;
+        itemLink += '</div>'
+    };
+
+    /* create compound object cards */
+    function compoundItems(compoundItem) {
+        var objectCount = Object.keys(compoundItem).length;
+        /* set up grid system for compound object cards */
+        itemImage = format.includes('compound_object') ? '<div class="row row-cols-2 row-cols-lg-4 g-2">' : "";
+        /* set up download dropdown button for compound object page */
+        compoundDownload = '<div class="btn-group" role="group"><button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Download</button> <ul class="dropdown-menu">';
+
+        /* generate a modal and card for each item in compound object */
+        for (let i = 0; i < compoundItem.length; i++) {
+            var compoundLink = findFileLink(compoundItem[i]);
+            var compoundFormat = compoundItem[i].format;
+            var compoundTitle = compoundItem[i].title;
+            var partOrder = i + 1;
+
+            /* account for items without title */
+            var itemTitle = typeof compoundTitle !== 'undefined' ? `<div class="small text-dark mb-2">${compoundTitle.split(" ").splice(0,4).join(" ")}...</div>` : '';
+
+            /* get thumbnail or icon for compound object cards based on item format */
+            var compoundIcon, compoundThumb;
+            if (compoundFormat.includes('image')) {
+                compoundIcon = compoundLink;
+            } else if (compoundFormat.includes('pdf')) {
+                compoundIcon = 'icon-pdf';
+            } else if (compoundFormat.includes('audio')) {
+                compoundIcon = 'icon-audio';
+            } else if (compoundFormat.includes('video')) {
+                compoundIcon = 'icon-video';
+            } else if (compoundFormat.includes('record')) {
+                compoundIcon = 'icon-record';
+            } else {
+                compoundIcon = 'icon-default';
+            }
+
+            /* set up image for compound object cards */
+            if (compoundFormat.includes('image')) {
+                compoundThumb = `<img class="img-thumbnail compound-thumb" src="${compoundIcon}" alt="image of ${compoundTitle ? compoundTitle : objectTitle + ', part ' + partOrder}">`;
+            } else {
+                compoundThumb = `
+                    <svg class="bi text-body compound-thumb" fill="currentColor" aria-hidden="true">
+                        <use xlink:href="/assets/lib/cb-icons.svg#${compoundIcon}" />
+                    </svg>
+                    <span class="sr-only d-none">${compoundTitle ? compoundTitle : 'Part ' + partOrder + ' of ' + objectTitle} - ${compoundFormat}</span>`;
+            }
+
+            /* capture index for previous and next modal items */
+            var itemPrev = i === 0 ? compoundItem[compoundItem.length - 1].objectid : compoundItem[i - 1].objectid;
+            var itemNext = i + 1 === compoundItem.length ? compoundItem[0].objectid : compoundItem[i + 1].objectid;
+
+            /* create item display and item download link */
+            addItem(compoundItem[i]);
+
+            /* create and add timeline button and map button; add item download link button*/
+            addButtons(compoundItem[i]);
+
+            /* define media type for stopMedia() function */
+            var mediaType;
+            if (compoundItem[i].youtubeid) {
+                mediaType = "youtube"
+            } else if (compoundItem[i].vimeoid) {
+                mediaType = "vimeo"
+            } else if (compoundItem[i].format.includes('video')) {
+                mediaType = "video"
+            } else if (compoundItem[i].format.includes('audio')) {
+                mediaType = "audio"
+            } else {
+                mediaType = "nomedia"
+            }
+
+            /* add multiples or compound objects to page */
+            if (format.includes('multiple')) {
+                /* add full size item to page */
+                itemImage += `
+                    <div id="${compoundItem[i].objectid}" class="mb-4">
+                        ${itemDisplay}
+                        ${compoundTitle ? `<div><small class="text-dark">${compoundTitle}</small></div>` : ''}
+                    </div>`;
+            } else if (format.includes('compound_object')) {
+                /* create compound object modal */
+                var itemModal = `
+                    <div class="modal fade" id="${compoundItem[i].objectid}" tabindex="-1" role="dialog" aria-labelledby="${compoundItem[i].objectid}ModalLabel" aria-hidden="true">
+                        <div class="modal-dialog modal-xxl">
+                            <div class="modal-content text-start">
+
+                                <div class="modal-header">
+                                    <div class="modal-title w-100" id="${compoundItem[i].objectid}ModalLabel">
+                                        <div class="row">
+                                            <div class="col-12 text-end">
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" onclick="stopMedia('${mediaType}', '${compoundItem[i].objectid}');history.pushState('', '', window.location.href.replace(/#.*$/, ''))"></button>
+                                            </div>
+                                            <div class="col-1 col-md-2">
+                                                <button data-bs-target="#${itemPrev}" data-bs-toggle="modal" onclick="stopMedia('${mediaType}', '${compoundItem[i].objectid}');window.location.hash='${itemPrev}'" class="btn btn-outline-dark btn-sm prev-child-button" >
+                                                    <svg class="bi icon-sprite" role="img" aria-label="Previous Item">
+                                                        <use xlink:href="/assets/lib/cb-icons.svg#arrow-left"/>
+                                                    </svg>
+                                                    <span class="d-none d-md-inline">Previous Item</span>
+                                                </button>
+                                            </div>
+                                            <div class="col-9 col-md-8 text-center">
+                                                <h3 class="h5">${objectTitle}
+                                                    <span class="d-none d-md-inline">-</span><span class="d-md-none"><br></span>
+                                                    Item ${partOrder} of ${compoundItem.length}
+                                                </h3>
+                                            </div>
+                                            <div class="col-1 col-md-2 text-end">
+                                                <button data-bs-target="#${itemNext}" data-bs-toggle="modal" onclick="stopMedia('${mediaType}', '${compoundItem[i].objectid}');window.location.hash='${itemNext}'" class="btn btn-outline-dark btn-sm next-child-button">
+                                                    <span class="d-none d-md-inline">Next Item</span>
+                                                    <svg class="bi icon-sprite" role="img" aria-label="Next Item">
+                                                        <use xlink:href="/assets/lib/cb-icons.svg#arrow-right"/>
+                                                    </svg>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="modal-body">
+                                    <div class="row">
+                                        <div class="col-md-8">
+                                            <div class="card mb-4 text-center">
+                                                <div class="m-2">
+                                                    ${itemDisplay}
+                                                </div>
+
+                                                <div class="my-2">
+                                                    ${itemLink}
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-4">
+                                            <div class="metadata">
+                                                ${generateMetadata(compoundItem[i])}
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                /* return the compound object card */
+                itemImage += `
+                    <div class="col">
+                        <div class="card h-100">
+                            <div class="my-auto">
+                                <div class="card-body text-center" id="${compoundItem[i].objectid}Card">
+                                    ${itemTitle}
+                                    <div class="mb-2">
+                                        ${compoundThumb}
+                                    </div>
+                                    
+                                    <!-- child object modal button -->
+                                    <a id="item-${i+1}"
+                                        role="button"
+                                        data-bs-toggle="modal"
+                                        href="#${compoundItem[i].objectid}"
+                                        onclick="window.location.hash='${compoundItem[i].objectid}'"
+                                        class="btn btn-sm btn-outline-secondary small stretched-link">
+                                        ${compoundFormat.includes("image") ? compoundFormat.split("/")[0].toUpperCase() : compoundFormat.split("/").pop().toUpperCase()} <svg class="bi icon-sprite" fill="currentColor" aria-hidden="true"><use xlink:href="/assets/lib/cb-icons.svg#${compoundFormat.includes('image') ? 'icon-image' : compoundIcon}"/></svg>
+                                    </a>
+
+                                    <!-- child object modal -->
+                                    ${itemModal}
+                                    <!-- end child modal -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            /* add compound object download links to download dropdown button */
+            compoundDownload += `<li><a class="dropdown-item" target="_blank" rel="noopener" href="${compoundLink}">${compoundTitle ? compoundTitle.split(" ").splice(0,3).join(" ") + '... (' + compoundFormat + ')' : 'Item ' + partOrder + ' (' + compoundFormat + ')'}</a></li>`;
+        }
+        if (format.includes('compound_object')) { itemImage += '</div>'; }
+        compoundDownload += '</ul></div></div>';
+    };
+
+    /* add items to page; generate compound objects if applicable */
+    if(compound_object.length > 0) { 
+        compoundItems(compound_object);
+    } else {
+        addItem(record);
+    }
+
+    /* add timeline, map, and download button links */
+    addButtons(record);
+
+    /* add content to item display area; page layout depends on item format */
+    if (compound_object.length > 0 && !record.format.includes('multiple')) {
+        itemContent = `
+            <div class="mb-4">
+                ${itemImage}
+                <div class="my-2">
+                    ${itemLink}
+                </div>
+            </div>
+        `;
+    } else if (record.format.includes('record')) {
+        itemContent = `
+            <div class="mb-4 text-center">
+                <div class="my-2">
+                    ${itemLink}
+                </div>
+            </div>
+        `;
+    } else if (record.format.includes('multiple')) {
+        itemContent = `
+            <div class="mb-4 text-center">
+                ${itemImage}
+                <div class="my-2">
+                    ${itemLink}
+                </div>
+            </div>
+        `;
+    } else if (record.format.includes('video')|| record.format.includes('audio')) {
+        itemContent = `
+            <div class="card mb-4 text-center">
+                <div class="card-body">
+                    ${itemImage}
+                    <div class="mt-2">
+                        ${itemLink}
+                    </div>
+                </div>
+            </div>
+        `;
+    } else if (record.format.includes('pdf')) {
+        itemContent = `
+            <div class="card mb-4 text-center">
+                <div class="card-body">
+                    <p>
+                        ${itemImage}
+                    </p>
+                    <div class="mt-2">
+                        ${itemLink}
+                    </div>
+                </div>
+            </div>
+        `;
+    } else {
+        itemContent = `
+            <div class="card mb-4 text-center">
+                ${itemImage}
+                <div class="card-body">
+                    ${itemLink}
+                </div>
+            </div>
+        `;
+    }
+    document.getElementById("item-content").innerHTML = itemContent;
+    
+    /* add item metadata */
+    document.getElementById("item-metadata").innerHTML = generateMetadata(record);
+
+    
+    /* add prev+next nav */
+    var backUrl = "/item.html?id=" + prev_id;
+    var forwardUrl = "/item.html?id=" + next_id;
+    /* add side buttons to page */
+    document.getElementById("item-nav").innerHTML = `<div class="d-none d-md-block">
+            <a id="back-button" class="previous btn btn-lg btn-secondary" href="${backUrl}">&laquo;</a>
+            <a id="next-button" class="next btn btn-lg btn-secondary" href="${forwardUrl}">&raquo;</a>
+        </div>`;
+    /* add bottom buttons to page */
+    document.getElementById("browse-buttons").innerHTML = `<a id="prev-button" class="btn btn-secondary" href="${backUrl}">&laquo; Previous</a>
+        <a class="btn btn-secondary" href="/browse.html">Back to browse</a>
+        <a id="for-button" class="btn btn-secondary" href="${forwardUrl}">Next &raquo;</a>`;
+
+    /* add back forward key functionality for modal arrows */
+    function leftModalArrowPressed() {
+        /* Get the modal element. */
+        var modalshow = document.querySelector(".modal.show");
+        /* If the modal exists, get the prev button element. */
+        if (modalshow) {
+            const prevButton = modalshow.querySelector(".prev-child-button");
+            /* If the prev button exists, click it. */
+            if (prevButton) {
+                prevButton.click();
+            }
+        }
+    };
+
+    function rightModalArrowPressed() {
+        /* Get the modal element. */
+        var modalshow = document.querySelector(".modal.show");
+        /* If the modal exists, get the prev button element. */
+        if (modalshow) {
+            const nextButton = modalshow.querySelector(".next-child-button");
+            /* If the prev button exists, click it. */
+            if (nextButton) {
+                nextButton.click();
+            }
+        }
+    };
+
+    function isModalShown() {
+        /* Get the modal element. */
+        const modal = document.querySelector(".modal.show");
+        /* Check if the modal has the "show" class. */
+        return modal && modal.classList.contains("show");
+    };
+
+    function isSpotlightModalShown() {
+        /* Get the modal element. */
+        const spotlight = document.getElementById("spotlight");
+        /* Check if the modal has the "show" class. */
+        return spotlight && spotlight.classList.contains("show");
+    }
+
+    document.onkeydown = function (evt) {
+        if (isSpotlightModalShown()) {
+
+        } else if (isModalShown()) {
+            /* The modal is shown. */
+            /* add back forward key press to modal */
+            evt = evt || window.event;
+            switch (evt.keyCode) {
+                case 37:
+                leftModalArrowPressed();
+                    break;
+                case 39:
+                rightModalArrowPressed();
+                    break;
+            }
+        }
+        else {
+            /* The modal is not shown. */
+            /* add back forward key press to page */
+            evt = evt || window.event;
+            switch (evt.keyCode) {
+                case 37:
+                location.href = backUrl;
+                    break;
+                case 39:
+                location.href = forwardUrl;
+                    break;
+            }
+        }
+    };}
+
+/* initiate the Item page */ 
+
+/* get objectid from URL */
+let url = new URL(window.location);
+var itemPageId = url.searchParams.get('id');
+
+/* function to init page after loading cb_items */
+var itemPageInit = function (cb_items) {
+
+    /* find the item by objectid */
+    var record_index = cb_items.findIndex(item => item.objectid == itemPageId); 
+    /* find any related children if applicable */ 
+    var child_records = cb_items.filter(item => item.parentid == itemPageId);
+
+    if (record_index != -1 && cb_items[record_index].parentid) {
+        // provide redirect for child items of compound objects
+        document.getElementById("bc-title").innerHTML = 'Child Item Error!';
+        document.getElementById("item-title").innerHTML = 'This id is a child item in a compound object, please visit the <a href="/item.html?id=' + cb_items[record_index].parentid + '#' + cb_items[record_index].objectid + '">parent item page to view</a>.';
+
+    } else if (record_index != -1) {
+        // display item if it exists
+        var prev_id, next_id;
+        
+        // find parents only 
+        var parent_items = cb_items.filter(item => !item.parentid );
+        var parent_record_index = parent_items.findIndex(item => item.objectid == itemPageId); 
+        // find next and previous record
+        var last = parent_items.length - 1;
+        if (parent_record_index === 0) {
+            prev_id = parent_items[last].objectid;
+        } else { 
+            prev_id = parent_items[parent_record_index - 1].objectid;
+        }
+        if (parent_record_index === last) {
+            next_id = parent_items[0].objectid;
+        } else {
+            next_id = parent_items[parent_record_index + 1].objectid;
+        }
+
+        // display item
+        displayItem(cb_items[record_index], prev_id, next_id, child_records);
+
+    } else {
+        /* no item with that ID */
+        document.getElementById("bc-title").innerHTML = 'Not found?';
+        document.getElementById("item-title").innerHTML = 'Sorry, item not found. Please visit <a href="/browse.html">Browse page</a> to find an item.';
+    }
+
+    /* all done, so hide loading animation */
+    document.getElementById("loading").style.display = "none";
+}
+
+// add feature function to includeFunctions array
+includeFunctions.push(itemPageInit);
+
+</script>
+
+<script>
+    window.addEventListener('load', function () {
+        if (window.location.hash) {
+            /* if url has a hash, open the related item modal */
+            var hashModal = decodeURIComponent(location.hash.substr(1));
+            if (document.querySelector('#' + hashModal + 'Card a')) {
+                document.querySelector('#' + hashModal + 'Card a').click();
+            }
+        }
+    });
+</script>
+<!-- dev buttons -->
+<div id="cbSetUpDevBtns" class="position-absolute top-0 end-0 p-3 bg-dark bg-opacity-75">
+    <button class="btn btn-sm btn-link text-white" onclick="refreshMetadata()" id="refreshButton">
+        <svg class="bi icon-sprite" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd" d="M8 3a5 5 0 1 0 4.546 2.914.5.5 0 0 1 .908-.417A6 6 0 1 1 8 2v1z"/>
+            <path d="M8 4.466V.534a.25.25 0 0 1 .41-.192l2.36 1.966c.12.1.12.284 0 .384L8.41 4.658A.25.25 0 0 1 8 4.466z"/>
+        </svg>
+        Refresh Metadata
+    </button>
+    <button class="btn btn-sm btn-link text-white" data-bs-toggle="modal" data-bs-target="#cbSetUpModal">
+        <svg class="bi icon-sprite" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z"/>
+            <path d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z"/>
+        </svg> 
+        Change Metadata
+    </button>
+</div>
+<!-- Set up modal -->
+<div class="modal fade" id="cbSetUpModal" tabindex="-1" aria-labelledby="cbSetUpModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title" id="cbSetUpModalLabel">CollectionBuilder-Sheets Config</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+
+                <p>Welcome to CollectionBuilder-Sheets!</p>
+                
+                <p>Using the options below you can select demo metadata to explore a pre-built collection, or load your own metadata from the web or your local computer. The configurations are temporarily stored in your browser's session storage, so will remain only until you close this window!</p>
+
+                <div class="accordion my-5" id="cbMetadataOptions">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Select Demo Metadata
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#cbMetadataOptions">
+                            <div class="accordion-body">
+                                <p>Select one of our example collections</p>
+                                <p>
+                                    <form id="demoMetadata" onsubmit="cbMetadataSelector(this.cbDemoMetadataSelect.value); return false;">
+                                        <div class="input-group">
+                                            <select name="cbDemoMetadataSelect" class="form-select" aria-label="Select demo metadata option">
+                                                <option selected value="https://collectionbuilder.github.io/collectionbuilder-sheets/assets/demo-metadata.csv">Default Demo Metadata</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/psychiana_cbdemo_gh.csv">Psychiana Demo</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/watkins_cbdemo_gh.csv">Watkins Mine Interiors Demo</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/idaho_cities_cbdemo_urls.csv">Idaho Cities Demo</option>
+                                                <option value="https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/nwpostcards_cbdemo_urls.csv">Northwest Historical Postcards Demo</option>
+                                            </select>
+                                            
+                                            <button class="btn btn-dark" type="submit">
+                                                Submit
+                                            </button>
+                                            
+                                        </div>
+                                    </form>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-3 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Use Metadata CSV Link (e.g. Google Sheet)
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#cbMetadataOptions">
+                            <div class="accordion-body">
+                                <p>Paste in the full url for a CSV hosted online, such as a published Google Sheet (see below for <a href="#how-to-publish-your-google-sheet">instructions</a>!)</p>
+                                <p>
+                                    <form id="metadataUrl" onsubmit="cbMetadataSelector(this.csvUrl.value); return false;">
+                                        <div class="input-group">
+                                            <input type="url" name="csvUrl" class="form-control" placeholder="Paste in the full URL to CSV hosted online">
+                                            <button class="btn btn-dark" type="submit">
+                                                Submit
+                                            </button>
+                                        </div>
+                                    </form>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-3 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Use Metadata CSV from your Computer
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#cbMetadataOptions">
+                            <div class="accordion-body">
+                                <p>Select a CSV file from your computer</p>
+                                <p>
+                                    <form id="metadataFile" onsubmit="cbMetadataSelector(this.csvFile.files[0]); return false;">
+                                        <div class="input-group">
+                                            <input type="file" accept=".csv" name="csvFile" class="form-control">
+                                            <button class="btn btn-dark" type="submit">
+                                                Submit
+                                            </button>
+                                        </div>
+                                    </form>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Metadata Tips</h2>
+
+                <p>Set up your metadata carefully following the <a href="/metadata.html">template guidelines</a>.
+                Be especially careful with column names in the first row–they need to exactly match the template, with no spaces and no extra white space at the end of the value. Records without an “objectid” will be skipped.</p>
+                    
+                <p>Note: no information is sent to the server, the metadata and configuration change is only on your computer.</p>
+                    
+                <h3 id="how-to-publish-your-google-sheet">How to Publish Your Google Sheet</h3>
+                    
+                <ul>
+                    <li>In your Google Sheet, ensure that your metadata is the first sheet in the spreadsheet (by default named "Sheet1"). The tabs can be dragged to reorder if necessary.</li>
+                    <li>Click “File”, “Share”, and select “Publish to the Web”.</li>
+                    <li>On the popup modal, use the dropdowns in “Link” tab to select “Entire Document” and “Comma-separated values (.csv)” options, then click “Publish” button.</li>
+                    <li>Copy the link that is provided.</li>
+                    <li>In the "Use Metadata CSV Link" form above, paste the link and click "Submit".</li>
+                </ul>
+                    
+                <p>For example, a published link looks like:</p>
+                
+                <p><code class="language-plaintext highlighter-rouge">https://docs.google.com/spreadsheets/d/e/2PACX-1vSn7AA-cbsXT3_nNUGftc1ab-CKXOJHMQCIENeR9NHElbyI9_qA99o0-HNZdG04v-M2_N21bUe_krQQ/pub?output=csv</code></p>
+                    
+                <h3 id="how-to-download-your-google-sheet-as-csv">How to Download Your Google Sheet as CSV</h3>
+                
+                <ul>
+                    <li>On your Google Sheet, switch to the sheet tab that contains your metadata (by default "Sheet1").</li>
+                    <li>Click “File”, “Download”, and select as "Comma Separated Values (.csv)”</li>
+                    <li>The file should download to your computer’s Downloads folder</li>
+                    <li>In the "Use Metadata CSV from your Computer" form above, click “Choose file” and navigate in your file explorer to select the downloaded CSV, then click "Submit".</li>
+                </ul>
+                
+                <h3 id="other-web-csv">Other Web CSV</h3>
+                
+                <p>If you have a CSV available anywhere on the web, you can use it by referencing the full URL. 
+                However, depending on where your CSV is hosted, you may encounter <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS/Errors">CORS errors</a>.</p>
+                
+                <p>For example, to use a CSV hosted in a GitHub repository, use the “raw” link:</p>
+                
+                <p><code class="language-plaintext highlighter-rouge">https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/psychiana_cbdemo_gh.csv</code></p>
+                
+                <p>Paste the link into the "Use Metadata CSV Link" form above and click Submit.</p>
+
+                <h2 id="share-via-url">Share via URL</h2>
+
+                <p>To share your work with others, the default template can also load web CSV metadata specified as a parameter in the URL.
+                Add your full metadata link to the end of the CB-Sheets instance’s URL as the “csv” option, like:</p>
+
+                <p><code class="language-plaintext highlighter-rouge">https://collectionbuilder.github.io/collectionbuilder-sheets/?csv=&lt;your metadata url here&gt;</code></p>
+
+                <p>For example:</p>
+
+                <p><code class="language-plaintext highlighter-rouge">https://collectionbuilder.github.io/collectionbuilder-sheets/?csv=https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/psychiana_cbdemo_gh.csv</code></p>
+
+                <p>or</p>
+
+                <p><code class="language-plaintext highlighter-rouge">https://collectionbuilder.github.io/collectionbuilder-sheets/?csv=https://docs.google.com/spreadsheets/d/e/2PACX-1vSn7AA-cbsXT3_nNUGftc1ab-CKXOJHMQCIENeR9NHElbyI9_qA99o0-HNZdG04v-M2_N21bUe_krQQ/pub?output=csv</code></p>
+
+                <p><strong>Note:</strong> the metadata URL can not have any <code class="language-plaintext highlighter-rouge">&amp;</code> (i.e. additional query string parameters). 
+                Having a <code class="language-plaintext highlighter-rouge">&amp;</code> in the URL will cause the parsing to fail.</p>
+ 
+            </div>
+        </div>
+    </div>
+</div>
+  
+<script src="/assets/lib/papaparse.min.js"></script>
+<script>
+
+/* set up the pageInit function that will run all item features and feature includes */ 
+function pageInit(items) {
+    // check for include functions on page
+    if(includeFunctions) { 
+        // iterate over functions and init
+        for (var i = 0; i < includeFunctions.length; ++i) {
+            try { 
+                includeFunctions[i](items);
+            } catch (error) {
+                console.log("Issue with include function: " + includeFunctions[i].name); 
+                console.error(error);
+            }
+        }
+    }
+}
+
+/* function to retrieve metadata, parse, add to sessionStorage, and init page */ 
+function cbGetMetadata(metadata_url) {
+    /* add loading icon while getting csv */ 
+    var loadingIcon = document.createElement("div");
+    loadingIcon.classList.add("text-center", "p-4");
+    loadingIcon.innerHTML = '<strong>Loading...</strong> <div class="spinner-border text-dark" role="status"></div>';
+    document.querySelector("main").prepend(loadingIcon);
+    /* use papaparse to get metadata from configured CSV URL, then init page */
+    Papa.parse(metadata_url, {
+        download: true,
+        header: true,
+        complete: (results) => { 
+            cb_items = results.data.filter(item => item["objectid"]);
+            sessionStorage.setItem("cb_items_store", JSON.stringify(cb_items));
+            pageInit(cb_items);
+            loadingIcon.classList.add('d-none');
+        },
+        error: (err) => {
+            console.log("There is an error parsing your CSV! Please check the configured URL or file. The most common issue is incorrect filename, path, or URL so that your CSV is not found.");
+        }
+    });
+}
+
+/* function used by set up modal to set metadata */ 
+function cbMetadataSelector(metadata_url) { 
+    // record in session store
+    sessionStorage.setItem("cb_metadata_set", metadata_url);
+    // remove old session store
+    sessionStorage.removeItem("cb_items_store");
+    // give url to papa parse
+    cbGetMetadata(metadata_url);
+    // redirect to home
+    window.location.href = "/";
+}
+
+/* function used by dev buttons to reload metadata */
+function refreshMetadata () {
+    // remove metadata
+    sessionStorage.removeItem("cb_items_store");
+    // reload
+    location.reload();
+}
+function resetMetadata () {
+    // remove data
+    sessionStorage.removeItem("cb_items_store");
+    sessionStorage.removeItem("cb_metadata_set");
+    // reload
+    location.reload();
+}
+
+
+/* set base variables */
+var cb_items = [];
+var config_metadata = "";
+
+/* set up the metadata */
+
+// check for csv option in url
+var queryString = new URLSearchParams(window.location.search);
+if (queryString.has('csv') && queryString.get('csv').trim().length > 0) {
+    // if url has csv query string, use that as metadata link
+    var metadataUrlParam = queryString.get('csv');
+    // record in session store
+    sessionStorage.setItem("cb_metadata_set", metadataUrlParam);
+    // give url to papa parse
+    cbGetMetadata(metadataUrlParam);
+} else  if (sessionStorage.getItem("cb_items_store")) {
+    // if items are already in sessionStorage init page
+    cb_items = JSON.parse(sessionStorage.getItem("cb_items_store"));
+    pageInit(cb_items);
+} else if (sessionStorage.getItem("cb_metadata_set") && sessionStorage.getItem("cb_metadata_set").includes("https://")) {
+    // if temporary metadata is set
+    cbGetMetadata(sessionStorage.getItem("cb_metadata_set"));
+} else if (config_metadata != "") { 
+    // if metadata is configured but not yet loaded
+    cbGetMetadata(config_metadata);
+} else {
+    // if no CSV is configured, show the setup modal
+    const setUpModal = new bootstrap.Modal(document.getElementById('cbSetUpModal')); 
+    setUpModal.show();
+}
+
+</script>
+    
+
+    <script>
+    // When the user scrolls down from the top of the document, show the button
+    window.onscroll = function () {
+        if (document.body.scrollTop > 500 || document.documentElement.scrollTop > 500) {
+            document.getElementById("scroll-to-top").style.display = "block";
+        } else {
+            document.getElementById("scroll-to-top").style.display = "none";
+        }
+    }
+</script>
+<a href="#maincontent" id="scroll-to-top" class="btn btn-link" title="Back to Top">
+    <span class="visually-hidden">Back to top</span>
+    <svg class="bi icon-sprite" role="img" aria-label="Up Arrow">
+        <use xlink:href="/assets/lib/cb-icons.svg#icon-back-to-top"/>
+    </svg>
+</a>
+  </body>
+</html>
